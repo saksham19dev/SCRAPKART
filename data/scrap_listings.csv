@@ -1,0 +1,8 @@
+listing_id,seller_id,seller_name,item_name,category,quantity_kg,available_quantity,suggested_price,price_per_kg,total_value,status
+SK001,SK1001,Rahul,Newspaper,Paper,50,50,15,15,750,Available
+SK002,SK1002,Amit,Plastic Bottles,Plastic,30,30,20,20,600,Available
+SK003,SK1003,Neha,Iron Scrap,Metal,100,100,30,30,3000,Available
+SK004,SK1004,Rohit,Aluminium,Metal,25,25,100,100,2500,Available
+SK005,SK1005,Priya,Cardboard,Paper,40,40,12,12,480,Available
+SK006,SK1006,Arjun,Copper,Metal,10,10,650,650,6500,Available
+SK007,SK1007,Simran,Glass Bottles,Glass,20,20,8,8,160,Available

@@ -1,7 +1,6 @@
 
-# Ignore user and application data
-data/
-CSV/
+# Ignore private user information
+data/users.json
 
 # Python cache
 __pycache__/
