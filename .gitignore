@@ -1,0 +1,11 @@
+
+# Ignore user and application data
+data/
+CSV/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
