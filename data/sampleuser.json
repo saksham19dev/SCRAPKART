@@ -1,0 +1,77 @@
+[
+    {
+        "user_id": "SK63942",
+        "name": "SAKSHAM GIRI",
+        "email": "girisaksham947@gmail.com",
+        "role": "buyer",
+        "salt": "bf3e570c71a627481477de770618acc9",
+        "password_hash": "a90b80a9fde69effc4d33d30c2361ae525bf6412148902b892b1ffd8e1d1442c",
+        "created_at": "2026-11-29T23:47:00"
+    },
+    {
+        "user_id": "SK65746",
+        "name": "SAKSHAM GIRI",
+        "email": "girisaksham564@gmail.com",
+        "role": "buyer",
+        "salt": "6dfdf37c812232d0d38a86c6fc1db59e",
+        "password_hash": "d614ba197b78dbad34d9add09162b7264264c8b6920ccdf80e79cfa9a9903f47",
+        "created_at": "2026-11-30T01:09:20"
+    },
+    {
+        "user_id": "SK97556",
+        "name": "Ashutosh Ranjan",
+        "email": "ashuu07@gmail.com",
+        "role": "seller",
+        "salt": "a2c88ea3e8c41ccc79921c092b890793",
+        "password_hash": "97f0eadcbb7aed6ad1b12f1e1575722a6e9960d642d868089b9ff11bad598549",
+        "created_at": "2026-11-30T01:15:09"
+    }
+]
+
+[
+    {
+        "user_id": "SK1001",
+        "name": "Rahul Sharma",
+        "email": "rahul.buyer@example.com",
+        "password": "Rahul@123",
+        "phone": "9000000001",
+        "city": "Delhi",
+        "account_type": "buyer"
+    },
+    {
+        "user_id": "SK1002",
+        "name": "Aman Verma",
+        "email": "aman.buyer@example.com",
+        "password": "Aman@123",
+        "phone": "9000000002",
+        "city": "Noida",
+        "account_type": "buyer"
+    },
+    {
+        "user_id": "SK1003",
+        "name": "Priya Singh",
+        "email": "priya.buyer@example.com",
+        "password": "Priya@123",
+        "phone": "9000000003",
+        "city": "Gurugram",
+        "account_type": "buyer"
+    },
+    {
+        "user_id": "SK1004",
+        "name": "Karan Mehta",
+        "email": "karan.buyer@example.com",
+        "password": "Karan@123",
+        "phone": "9000000004",
+        "city": "Jaipur",
+        "account_type": "buyer"
+    },
+    {
+        "user_id": "SK1005",
+        "name": "Neha Gupta",
+        "email": "neha.buyer@example.com",
+        "password": "Neha@123",
+        "phone": "9000000005",
+        "city": "Lucknow",
+        "account_type": "buyer"
+    }
+]
