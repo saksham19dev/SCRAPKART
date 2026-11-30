@@ -562,7 +562,7 @@ def browse_scrap(user):
         item for item in listings
 
         if item.get("available_quantity", 0) > 0
-        and item.get("status") == "available"
+       and item.get("status", "").lower() == "available"
         and item.get("seller_id") != user["user_id"]
     ]
 
